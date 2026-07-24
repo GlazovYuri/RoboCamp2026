@@ -1,7 +1,9 @@
+# Это копия шаблона репозитория от команды SPbUnited для занятий в роболагере 2026 года
+
 ## Установка
 
 1. Создайте собственный репозиторий
-2. Сделайте ```git@github.com:SPBUnited-Junior/StrategyTemplate.git``` 
+2. Сделайте ```git remote add upstream git@github.com:GlazovYuri/RoboCamp2026.git``` 
 3. Обновите upstream: ```git fetch upstream```
 4. Подтяните изменения из upstream и ребазируйтесь на них: ```git rebase upstream/master```
 
