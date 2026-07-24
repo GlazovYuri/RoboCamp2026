@@ -181,7 +181,6 @@ else:
     KEEP_BALL_DIST = 500 + ROBOT_R
 
 # is_ball_in
-GRAB_ALIGN_DIST = ROBOT_R + BALL_R
 BALL_GRABBED_DIST = 110
 BALL_GRABBED_ANGLE = 0.8
 
@@ -191,23 +190,7 @@ KICK_ALIGN_ANGLE = 0.15
 KICK_ALIGN_DIST = 200
 KICK_ALIGN_OFFSET = 40
 
-# for grabbing ball
-GRAB_DIST = 80
-GRAB_MULT = 4  # speed = dist * mult
-GRAB_OFFSET_ANGLE = 0.4
-# #careful grab
-GRAB_CAREFUL_DIST = 100
-GRAB_CAREFUL_MULT = 4  # speed = dist * mult
-GRAB_CAREFUL_OFFSET_ANGLE = 0.3
 
-FAST_GRAB_DIST = 88
-FAST_GRAB_MULT = 4  # angle_to_turn / angle_to_grab; >2!!!
-MAX_ERR_ANGLE = math.pi / 18
-if IS_SIMULATOR_USED:
-
-    GRAB_OFFSET_ANGLE = 0.35
-
-    GRAB_DIST = 85
 # VOLTAGES
 if DIV == Div.C:
     VOLTAGE_SHOOT = 6
